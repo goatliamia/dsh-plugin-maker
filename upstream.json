@@ -6,7 +6,7 @@
   "upstreams": [
     {
       "repo": "deepseek-ai/deepseek-harness",
-      "pinned": "dsh-v0.3.0-alpha.1",
+      "pinned": "dsh-v0.3.0-rc.1",
       "watch": [
         {
           "path": "packages/bundle",
